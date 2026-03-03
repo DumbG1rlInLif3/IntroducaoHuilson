@@ -1,0 +1,26 @@
+fun main() {
+
+    //5 + 2
+    do {
+    println("Digite sua operação: ")
+    println("Ou digite 'Sair' para finalizar.")//permite o usuário continuar fazendo operações até ele decidir sair
+
+        val op = readln().replace(" ", "").trim()
+
+        if (op.contains("+") || op.contains("-")) {
+            val soma = op.split('+')
+            println(soma[0].toInt() + soma[1].toInt())
+        } else if (op == "-") {
+            val sub = op.split('-')
+            println(sub[0].toInt() - sub[1].toInt())
+        } else if (op == "*") {
+            val mult = op.split('*')
+            println(mult[0].toInt() * mult[1].toInt())
+        } else if (op == "/") {
+            val div = op.split('/')
+            println(div[0].toInt() / div[1].toInt())
+        }
+    } while (op != "Sair")
+    println("Encerrando...")
+}
+//não está funcionando...
